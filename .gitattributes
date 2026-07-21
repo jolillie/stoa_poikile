@@ -1,0 +1,3 @@
+# Raw corpus files are immutable upstream bytes. Preserve their whitespace so
+# the committed SHA-256 values remain meaningful.
+corpus/raw/** -whitespace

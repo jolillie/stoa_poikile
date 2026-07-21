@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evening Review"
+  short_description: "Review the day through grounded Stoic practice"
+  default_prompt: "Use $evening-review to examine my day through grounded Stoic practice."

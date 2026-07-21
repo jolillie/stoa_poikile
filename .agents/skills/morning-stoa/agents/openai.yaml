@@ -1,0 +1,4 @@
+interface:
+  display_name: "Morning Stoa"
+  short_description: "Begin the day with grounded Stoic counsel"
+  default_prompt: "Use $morning-stoa to help me begin today with grounded Stoic counsel."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Convene the Stoa"
+  short_description: "Gather a focused council of Stoic advisors"
+  default_prompt: "Use $convene-council to gather a focused Stoic council on this question."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Consult a Stoic"
+  short_description: "Seek source-grounded counsel from one Stoic"
+  default_prompt: "Use $consult-stoic to help me examine this situation with one source-grounded advisor."
